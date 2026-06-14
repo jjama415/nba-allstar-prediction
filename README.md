@@ -39,6 +39,3 @@ Technologies
 - Scikit learn
 - Matplotlib
 - Jupyter Notebook
-
-Ai tools were used to assist with debugging and workflow guidance.
-All project decisions, data preparation, analysis, interpretation, and conclusions were completed by me
